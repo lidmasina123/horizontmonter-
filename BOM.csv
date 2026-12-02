@@ -1,0 +1,13 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+battery,Part,1,26.60,26.60,https://www.gaoneng.shop/products/gaoneng-gnb-4s-14.8v-550mah-70c-xt30-lipo-battery,gaoneng,Already own,
+Belt Drive 2812,Part,1,44.21,44.21,https://sobotz.com/en/product/belt-drive-2812/,sobotz,Paying myself,
+driwe esc,Part,1,33.59,33.59,https://sobotz.com/en/product/dominion-dual-brushed-drive-esc/,sobotz,Grant,
+weapon esc,Part,1,44.32,44.32,https://sobotz.com/en/product/vortex-80a-esc-by-repeat-robotics/,sobotz,Grant,
+driwe motors,Part,2,15.00,30.00,https://sobotz.com/en/product/sbtz_n20_600/,sobotz,Already own,
+shiping for sobotz,Shipping,1,7.14,7.14,https://sobotz.com/en/checkout/,sobotz,Grant,
+reciver,Part,2,9.99,19.98,https://radiomasterrc.com/collections/receivers/products/xr2-nano-2-4ghz-expresslrs-receiver,radiomasterrc,Grant,
+remote,Part,1,71.50,71.50,https://radiomasterrc.com/products/pocket-crush-radio-controller,radiomasterrc,Grant,
+shiping for radiomasterrc,Part,1,32.00,32.00,https://radiomasterrc.com/checkouts/cn/hWNJpFfdGfu6hN590iAr5DON/en-lv?_r=AQABfvap2sGm8OaZ__HiBtW_lTofR44aZZOH5ITpibHaQTf9xvtz,radiomasterrc,Grant,
+tax for radiomasterrc,Tax or fee,1,19.21,19.21,https://radiomasterrc.com/checkouts/cn/hWNJpFfdGfu6hN590iAr5DON/en-lv?_r=AQABfvap2sGm8OaZ__HiBtW_lTofR44aZZOH5ITpibHaQTf9xvtz,radiomasterrc,Grant,
+Total,,,,328.55,,,,
+Grant total,,,,227.74,,,,
